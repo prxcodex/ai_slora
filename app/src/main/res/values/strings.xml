@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SLORA</string>
+    <string name="accessibility_service_label">SLORA Phone Control</string>
+    <string name="accessibility_service_description">Optional. Lets SLORA open apps, go Home or Back, scroll, and tap visible items only when you start a task. Off by default. Never reads passwords or PINs.</string>
+</resources>
