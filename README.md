@@ -42,3 +42,7 @@ Turn on **Phone control** in the drawer, then enable **SLORA Phone Control** in 
 ## Privacy
 
 Chats, settings, and memory stay on the device. Text, attachments, and voice audio sent to Gemini are processed by Google under the terms of the API you use. There is no analytics or telemetry.
+
+## Build status
+
+Build trigger: push to `main` (this commit). Check the latest run under **Actions**.
